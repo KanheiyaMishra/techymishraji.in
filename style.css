@@ -96,6 +96,7 @@ footer .btn:hover{background:var(--pink);color:var(--ink)}
   section{padding:60px 0}
   .brand{width:100%}
   .stage{grid-template-columns:minmax(0,1fr);gap:0}
+  h1{text-wrap:balance}
   .pitch{padding:22px 0 26px}
   .cast{max-width:480px;margin-inline:auto}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
