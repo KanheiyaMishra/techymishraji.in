@@ -64,6 +64,8 @@ fetch('videos.json').then(r => { if (!r.ok) throw r.status; return r.json(); }).
     $('grid').children[FIRST].firstChild.focus({preventScroll: true});
   };
   show();
+  // The list pushes later sections down, so go to the linked section again.
+  if (location.hash.length > 1) $(location.hash.slice(1))?.scrollIntoView({behavior: 'instant'});
 }).catch(() => {
   const a = el('a', '', 'Saare videos YouTube par dekho');
   a.href = 'https://www.youtube.com/@techymishraji/videos';
