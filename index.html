@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechyMishraji: koi bhi tech concept, aasaan kahani mein</title>
+<meta name="description" content="Azure, networking, Linux, Docker, Git aur AI ko cartoon kahaniyon aur practical tutorials se samjho, simple Hindi mein. Saare videos YouTube par free.">
+<link rel="canonical" href="https://techymishraji.in/">
+<meta property="og:title" content="TechyMishraji">
+<meta property="og:description" content="Koi bhi tech concept, aasaan kahani mein. Simple Hindi mein, bilkul free.">
+<meta property="og:image" content="https://techymishraji.in/img/og.jpg">
+<meta property="og:url" content="https://techymishraji.in/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f5fd6">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#videos">Seedha videos par jao</a>
+
+<header class="hero">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#"><img src="img/icon.svg" alt="" width="44" height="44">TechyMishraji</a>
+    <a href="#videos">Videos</a>
+    <a href="#series">Chai shop series</a>
+    <a href="#mishraji">Mishraji kaun hain</a>
+  </nav>
+  <div class="wrap stage">
+    <div class="pitch">
+      <h1>Koi bhi tech concept, aasaan kahani mein</h1>
+      <p>Azure, Linux, Docker, Git aur AI ko cartoon kahaniyon aur practical tutorials se samjho. Simple Hindi mein, bilkul free.</p>
+      <div class="acts">
+        <a class="btn" href="https://www.youtube.com/@techymishraji?sub_confirmation=1">YouTube par subscribe karo</a>
+        <a class="btn plain" href="#videos">Apna topic dhoondho</a>
+      </div>
+    </div>
+    <img class="cast" src="img/cast.svg" width="990" height="800" alt="TechyMishraji ke cartoon kirdaar: laal cap aur chashme wale Mishraji, neeli kurti wali expert, aur beech mein muskurata hua server">
+  </div>
+</header>
+
+<main>
+<section class="strip" aria-labelledby="strip-h">
+  <div class="wrap">
+    <h2 id="strip-h">Yeh page aap tak kaise pahuncha?</h2>
+    <p class="lead">Aapne abhi yeh website kholi. Peeche chaar kadam hue, aur neeche ka samay aapke apne browser ne naapa hai.</p>
+    <ol class="panels">
+      <li>
+        <img src="img/strip-1.svg" width="640" height="480" alt="Mishraji browser mein techymishraji.in likhte hain">
+        <div><h3>Aapne naam likha</h3><p>Browser ko sirf naam pata hai. Server tak pahunchne ke liye use IP address chahiye.</p></div>
+      </li>
+      <li>
+        <img src="img/strip-2.svg" width="640" height="480" alt="DNS ki list mein techymishraji.in ke saamne IP address likha hai" loading="lazy">
+        <div><h3>DNS ne address bataya</h3><p>DNS internet ki phone book hai. Naam do, IP address le lo.</p><p class="ms" id="t-dns" hidden></p></div>
+      </li>
+      <li>
+        <img src="img/strip-3.svg" width="640" height="480" alt="Mishraji aur server ke beech taala laga hua connection, port 443 par" loading="lazy">
+        <div><h3>Taala laga connection bana</h3><p>Browser server ke port 443 se juda. HTTPS ki wajah se beech mein koi aapka data padh nahi sakta.</p><p class="ms" id="t-con" hidden></p></div>
+      </li>
+      <li>
+        <img src="img/strip-4.svg" width="640" height="480" alt="Server khush hai, page browser mein khul gaya" loading="lazy">
+        <div><h3>Server ne page bhej diya</h3><p>Browser ne page maanga, server ne HTML bheja, aur ab aap use padh rahe ho.</p><p class="ms" id="t-res" hidden></p></div>
+      </li>
+    </ol>
+    <p class="total"><span id="t-all"></span> <a href="https://www.youtube.com/watch?v=JtsSkBZABac">Server, port aur localhost ki poori kahani dekho</a></p>
+  </div>
+</section>
+
+<section id="videos" aria-labelledby="videos-h">
+  <div class="wrap">
+    <h2 id="videos-h">Aaj kya seekhna hai?</h2>
+    <form class="find" role="search" onsubmit="return false">
+      <label for="q">Topic ya command likho</label>
+      <input id="q" type="search" placeholder="jaise: docker, ssh, vnet" autocomplete="off">
+    </form>
+    <div class="topics" id="topics" role="group" aria-label="Topic chuno"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <button class="btn more" id="more" type="button" hidden></button>
+    <noscript><p><a href="https://www.youtube.com/@techymishraji/videos">Saare videos YouTube par dekho</a></p></noscript>
+  </div>
+</section>
+
+<section id="series" aria-labelledby="series-h">
+  <div class="wrap duo">
+    <img src="img/shop.svg" width="900" height="790" alt="Mishraji apni chai shop ke counter par, saamne menu wala laptop" loading="lazy">
+    <div>
+      <h2 id="series-h">Ek Chai Shop ka Network</h2>
+      <p>Ek chai ki dukaan online jaati hai, aur uske saath poora networking samajh aata hai. Har part mein Azure se connection bhi.</p>
+      <ol class="route">
+        <li class="on"><a href="https://www.youtube.com/watch?v=JtsSkBZABac">Localhost, port aur server</a><span>Abhi dekho, 10:24</span></li>
+        <li>Private aur public IP<span>Agla part, jaldi aa raha hai</span></li>
+        <li>NAT</li><li>DNS</li><li>HTTPS</li><li>Firewall</li><li>Load balancer</li>
+      </ol>
+      <a class="btn" href="https://www.youtube.com/playlist?list=PLQEfSMVoP65I">Series ki playlist kholo</a>
+    </div>
+  </div>
+</section>
+
+<section id="mishraji" aria-labelledby="me-h">
+  <div class="wrap me">
+    <img src="img/icon.svg" width="512" height="512" alt="Mishraji ka cartoon chehra" loading="lazy">
+    <div>
+      <h2 id="me-h">Mishraji kaun hain?</h2>
+      <p>Kanheiya Mishra. 13 saal se zyada servers, cloud aur DevOps mein kaam kiya hai, aur aaj zyada kaam Azure par hota hai.</p>
+      <p>Mushkil topic aksar mushkil shabdon ki wajah se mushkil lagta hai. Isliye yahan pehle kahani aati hai, phir command.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Agla video kis topic par ho?</h2>
+    <p>Kisi bhi video ke comment mein apna topic likh do.</p>
+    <ul class="links">
+      <li><a class="btn" href="https://www.youtube.com/@techymishraji">YouTube</a></li>
+      <li><a class="btn plain" href="https://www.instagram.com/techymishraji/">Instagram</a></li>
+      <li><a class="btn plain" href="https://www.facebook.com/1567429553118927">Facebook</a></li>
+      <li><a class="btn plain" href="https://www.linkedin.com/company/techymishraji/">LinkedIn</a></li>
+    </ul>
+    <p class="fine">Animated videos ke kirdaar cartoon hain aur awaazein AI se bani hain.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
